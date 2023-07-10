@@ -13,6 +13,6 @@ If you setup your mail client on your device prior to resetting your password, p
 ## Web mail access
 You may choose to access your email from our convenient web mail client. From any internet connected computer or smartphone visit your own mail client for your inkbird provided domain.
 
-The address can be composed like: http://mail.<your domain>.cust.b.hostedemail.com
+The address can be composed like: ```http://mail.<your domain>.cust.b.hostedemail.com```
 
 <img width="847" alt="Screen_Shot_2021-05-14_at_4 49 32_PM" src="https://github.com/inkbird-io/.github/assets/753288/432e112b-b8ad-4d0c-9b29-9d32b8f64529">
