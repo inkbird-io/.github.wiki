@@ -1,4 +1,4 @@
-Follow the following instructions to access your inkbird provided email.
+Follow these instructions to access your inkbird provided email.
 
 ## Add your email account to your favorite email client
 ```
